@@ -1,1 +1,2 @@
 Kenneth Cunningham
+cunniken@oregonstate.edu
